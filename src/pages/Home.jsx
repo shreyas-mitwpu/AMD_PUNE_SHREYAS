@@ -5,11 +5,17 @@ import RecipeGrid from '../components/RecipeGrid';
 
 const Home = () => {
   return (
-    <>
-      <Hero />
-      <Dashboard />
-      <RecipeGrid />
-    </>
+    <div className="page-transition">
+      <div className="stagger-1">
+        <Hero />
+      </div>
+      <div className="stagger-2">
+        <Dashboard />
+      </div>
+      <div className="stagger-3">
+        <RecipeGrid />
+      </div>
+    </div>
   );
 };
 

@@ -14,6 +14,9 @@ const Header = () => {
         <button className="icon-btn" aria-label="Notifications">🔔</button>
         <div className="avatar">{user.name.charAt(0)}</div>
       </div>
+      <div className="health-context-bar">
+        <div className="health-context-fill"></div>
+      </div>
     </header>
   );
 };

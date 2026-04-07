@@ -22,6 +22,11 @@ const Sidebar = () => {
         <Link to="/community" className={isActive('/community')}>🌍 Community</Link>
         <Link to="/profile" className={isActive('/profile')}>⚙️ Profile & Health</Link>
       </nav>
+      <div style={{ padding: '2rem 1.5rem', marginTop: 'auto' }}>
+        <button className="btn-primary" style={{ width: '100%', display: 'flex', justifyContent: 'center', gap: '0.5rem' }}>
+          <span>⚡</span> Quick Log
+        </button>
+      </div>
     </aside>
   );
 };
