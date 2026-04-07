@@ -11,7 +11,7 @@ const RecipeGrid = () => {
     <section className="recipes-section animate-slide" id="recipes" style={{ animationDelay: '0.4s' }}>
       <div className="section-header">
         <h2 className="section-title">Trending Recipes</h2>
-        <button className="btn-secondary">View All</button>
+        <button className="btn-secondary" aria-label="View all trending recipes">View All</button>
       </div>
       <div className="recipes-grid">
         {recipes.map((recipe, index) => (

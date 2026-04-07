@@ -12,7 +12,7 @@ const Navbar = () => {
         <li><a href="#recipes">Recipes</a></li>
         <li><a href="#tracker">Tracker</a></li>
       </ul>
-      <button className="btn-primary">Get Started</button>
+      <button className="btn-primary" aria-label="Get Started with Lumina Bites">Get Started</button>
     </nav>
   );
 };
