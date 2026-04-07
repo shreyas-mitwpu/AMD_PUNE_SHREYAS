@@ -1,15 +1,15 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap');
 
 :root {
-  --primary-color: #10b981; /* Emerald Green */
-  --secondary-color: #f97316; /* Sunset Orange */
-  --bg-color: #0f172a; /* Deep Slate */
-  --bg-color-alt: #1e293b;
-  --text-color: #f8fafc;
-  --text-muted: #94a3b8;
-  --glass-bg: rgba(30, 41, 59, 0.7);
-  --glass-border: rgba(255, 255, 255, 0.1);
-  --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  --primary-color: #65a30d; /* Olive Green / Fresh */
+  --secondary-color: #d97706; /* Harvesting Amber */
+  --bg-color: #fefce8; /* Warm Cream / Natural Light */
+  --bg-color-alt: #fef3c7;
+  --text-color: #1f2937; /* Dark Slate Gray for readability */
+  --text-muted: #4b5563; /* Warm Muted Gray */
+  --glass-bg: rgba(255, 255, 255, 0.7);
+  --glass-border: rgba(0, 0, 0, 0.1);
+  --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.05);
   --font-display: 'Outfit', sans-serif;
   --font-sans: 'Inter', sans-serif;
 }

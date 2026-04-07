@@ -1,18 +1,18 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 
 const Navbar = () => {
   return (
     <nav className="navbar glass-panel animate-slide">
       <div className="navbar-brand">
         <span className="brand-icon">🍃</span>
-        <h1>NutriVista</h1>
+        <h1>Lumina Bites</h1>
       </div>
       <ul className="navbar-links">
-        <li><a href="#dashboard">Dashboard</a></li>
-        <li><a href="#recipes">Recipes</a></li>
-        <li><a href="#tracker">Tracker</a></li>
+        <li><Link to="/">Home</Link></li>
+        <li><Link to="/lunch">Lunch AI</Link></li>
       </ul>
-      <button className="btn-primary" aria-label="Get Started with Lumina Bites">Get Started</button>
+      <Link to="/login" className="btn-primary" style={{ textDecoration: 'none', display: 'inline-block' }} aria-label="Go to login page">Login</Link>
     </nav>
   );
 };
