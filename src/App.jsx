@@ -16,6 +16,9 @@ import MealPlan from './pages/MealPlan';
 import Recipes from './pages/Recipes';
 import PredictiveAlerts from './components/PredictiveAlerts';
 
+import './index.css';
+import './styles/components.css';
+
 function App() {
   return (
     <AppProvider>
