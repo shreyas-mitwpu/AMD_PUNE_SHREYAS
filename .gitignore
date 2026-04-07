@@ -1,0 +1,21 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# Dependencies
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor utilities
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+
+# Security - CRITICAL DO NOT COMMIT
+.env
+.env.local
+.env.*.local
