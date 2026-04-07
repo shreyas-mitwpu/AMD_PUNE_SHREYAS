@@ -12,8 +12,33 @@ export const AppProvider = ({ children }) => {
     waterIntake: 2.0
   });
 
+  const addCalories = (amount) => {
+    setUser(prev => ({
+      ...prev,
+      consumedCalories: prev.consumedCalories + amount
+    }));
+  };
+
+  const addWater = (amountLiters) => {
+    setUser(prev => ({
+      ...prev,
+      waterIntake: parseFloat((prev.waterIntake + amountLiters).toFixed(1))
+    }));
+  };
+
+  const updateMacros = (newMacros) => {
+    setUser(prev => ({
+      ...prev,
+      macros: {
+        protein: prev.macros.protein + (newMacros.protein || 0),
+        carbs: prev.macros.carbs + (newMacros.carbs || 0),
+        fats: prev.macros.fats + (newMacros.fats || 0),
+      }
+    }));
+  };
+
   return (
-    <AppContext.Provider value={{ user, setUser }}>
+    <AppContext.Provider value={{ user, setUser, addCalories, addWater, updateMacros }}>
       {children}
     </AppContext.Provider>
   );

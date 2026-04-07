@@ -1,15 +1,18 @@
-import React from 'react';
-import CalorieRing from './CalorieRing';
-import MacroBar from './MacroBar';
+import { useAppContext } from '../context/AppContext';
 
 const Dashboard = () => {
+  const { user, addWater } = useAppContext();
+  
+  const waterPercentage = (user.waterIntake / 2.5) * 100;
+  const cups = Array(5).fill(0).map((_, i) => (i + 1) * 0.5 <= user.waterIntake);
+
   return (
     <section className="dashboard-section animate-slide" id="dashboard">
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1.5rem', flexWrap: 'wrap', gap: '1rem' }}>
         <h2 className="section-title" style={{ marginBottom: 0 }}>Daily Insights</h2>
         <div style={{ display: 'flex', gap: '1rem' }}>
            <button className="btn-primary" aria-label="Quick log food">Log Food 📸</button>
-           <button className="btn-secondary" aria-label="Log water">Log Water 💦</button>
+           <button className="btn-secondary" onClick={() => addWater(0.25)} aria-label="Log water">Log Water 💦</button>
         </div>
       </div>
       
@@ -24,14 +27,14 @@ const Dashboard = () => {
         <div className="glass-panel metric-card water-wave stagger-3">
           <h3>Water Intake</h3>
           <div className="water-tracker" style={{ margin: '2rem 0' }}>
-            <span className="glass-cup filled" role="img" aria-label="water">💧</span>
-            <span className="glass-cup filled" role="img" aria-label="water">💧</span>
-            <span className="glass-cup filled" role="img" aria-label="water">💧</span>
-            <span className="glass-cup filled" role="img" aria-label="water">💧</span>
-            <span className="glass-cup empty" role="img" aria-label="water empty" style={{ opacity: 0.3 }}>💧</span>
+            {cups.map((filled, i) => (
+              <span key={i} className={`glass-cup ${filled ? 'filled' : 'empty'}`} 
+                    role="img" aria-label={filled ? "water" : "water empty"}
+                    style={{ opacity: filled ? 1 : 0.3 }}>💧</span>
+            ))}
           </div>
-          <p className="metric-detail">2.0L / 2.5L</p>
-          <button className="btn-secondary" style={{ marginTop: '1rem', width: '100%', fontSize: '0.9rem' }}>+ 250ml</button>
+          <p className="metric-detail">{user.waterIntake}L / 2.5L</p>
+          <button className="btn-secondary" onClick={() => addWater(0.25)} style={{ marginTop: '1rem', width: '100%', fontSize: '0.9rem' }}>+ 250ml</button>
         </div>
 
         <div className="glass-panel metric-card stagger-4">
