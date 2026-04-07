@@ -11,15 +11,10 @@ import AIChat from './pages/AIChat';
 import Gamification from './pages/Gamification';
 import Community from './pages/Community';
 import Profile from './pages/Profile';
+import FoodLog from './pages/FoodLog';
+import MealPlan from './pages/MealPlan';
+import Recipes from './pages/Recipes';
 import PredictiveAlerts from './components/PredictiveAlerts';
-
-import './index.css';
-import './styles/components.css';
-
-// Phase 3-5 Skeleton Pages
-const FoodLog = () => <div style={{padding:'2rem'}} className="animate-fade"><h2>Food Log</h2><p className="text-muted">Loading AI Snapshot Engine...</p></div>;
-const MealPlan = () => <div style={{padding:'2rem'}} className="animate-fade"><h2>Meal Plan</h2><p className="text-muted">Syncing Calendar data...</p></div>;
-const Recipes = () => <div style={{padding:'2rem'}} className="animate-fade"><h2>Recipes</h2><p className="text-muted">Fetching local database...</p></div>;
 
 function App() {
   return (
